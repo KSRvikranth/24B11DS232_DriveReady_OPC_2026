@@ -2,7 +2,7 @@
 """Task 4: Tool-Using Hotel Agent, Pydantic Validation & Google Sheets."""
 
 # Install once in Google Colab or your local environment:
-# !pip install -q langchain langchain-groq gspread
+!pip install -q langchain langchain-groq gspread
 
 import os
 from typing import Literal
