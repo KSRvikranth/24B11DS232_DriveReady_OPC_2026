@@ -2,10 +2,10 @@
 """Task 1: Hotel Management Assistant & Prompt Guard."""
 
 # Install once in Google Colab or your local environment:
-# !pip install -q langchain-groq groq
+!pip install -q langchain-groq groq
 
-import os
 from langchain_groq import ChatGroq
+import os
 
 def load_groq_api_key():
     """Load the same Groq secret used by the reference project."""
