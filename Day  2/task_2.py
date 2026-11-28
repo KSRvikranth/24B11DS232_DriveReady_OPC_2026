@@ -2,7 +2,7 @@
 """Task 2: Stateful Multi-Turn Hotel Assistant Using Groq API."""
 
 # Install once in Google Colab or your local environment:
-# !pip install -q openai
+!pip install -q openai
 
 import os
 import json
