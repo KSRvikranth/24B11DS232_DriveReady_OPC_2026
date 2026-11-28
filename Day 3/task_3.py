@@ -2,7 +2,7 @@
 """Task 3: Hotel Assistant, Evaluation Suite & Agent Preview."""
 
 # Install once in Google Colab or your local environment:
-# !pip install -q langchain langchain-groq
+!pip install -q langchain langchain-groq
 
 import os
 import csv
