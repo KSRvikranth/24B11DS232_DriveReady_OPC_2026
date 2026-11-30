@@ -11,7 +11,7 @@ from typing import Literal
 from typing_extensions import TypedDict
 
 # In Colab, install dependencies in a separate cell:
-# !pip install -q -U langchain langchain-core langchain-groq langgraph chromadb gspread google-auth pydantic
+!pip install -q -U langchain langchain-core langchain-groq langgraph chromadb gspread google-auth pydantic
 
 def load_groq_api_key():
     """Load the same Groq secret used in the reference project."""
