@@ -1,0 +1,7 @@
+langgraph
+langchain
+langchain-groq
+chromadb
+python-dotenv
+pydantic
+typing-extensions
